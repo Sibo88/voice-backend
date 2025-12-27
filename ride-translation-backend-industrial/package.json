@@ -1,0 +1,18 @@
+{
+  "name": "ride-translation-backend-industrial",
+  "version": "1.0.0",
+  "description": "Live speech translation backend",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@google-cloud/speech": "^7.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "ws": "^8.18.3"
+  }
+}
